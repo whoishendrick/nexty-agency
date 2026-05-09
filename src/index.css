@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  @apply text-gray-900 bg-white;
+}
+
+.container {
+  @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.section {
+  @apply py-16 sm:py-24 lg:py-32;
+}
+
+.gradient-luxury {
+  @apply bg-gradient-to-b from-black via-gray-900 to-black;
+}
+
+.btn-primary {
+  @apply px-8 py-3 rounded font-semibold text-white bg-yellow-600 hover:bg-yellow-700 transition duration-300 uppercase tracking-wide text-sm;
+}
+
+.btn-secondary {
+  @apply px-8 py-3 rounded font-semibold text-yellow-600 border-2 border-yellow-600 hover:bg-yellow-50 transition duration-300 uppercase tracking-wide text-sm;
+}
+
+.btn-ghost {
+  @apply px-8 py-3 rounded font-semibold text-gray-700 hover:text-yellow-600 transition duration-300 uppercase tracking-wide text-sm;
+}
+
+.heading-lg {
+  @apply text-4xl sm:text-5xl lg:text-6xl font-serif font-bold tracking-tight;
+}
+
+.heading-md {
+  @apply text-3xl sm:text-4xl font-serif font-bold tracking-tight;
+}
+
+.heading-sm {
+  @apply text-xl sm:text-2xl font-serif font-bold tracking-tight;
+}
+
+.text-muted {
+  @apply text-gray-500;
+}
+
+.luxury-divider {
+  @apply w-12 h-1 bg-gradient-to-r from-yellow-600 to-yellow-500 my-6;
+}
+
+.card-luxury {
+  @apply bg-white border border-gray-200 hover:border-yellow-600 hover:shadow-2xl transition duration-300;
+}
