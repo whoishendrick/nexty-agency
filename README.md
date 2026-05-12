@@ -83,6 +83,3 @@ nexty-agency/
 - **Tailwind CSS** - Utility-first CSS framework
 - **React Router** - Client-side routing
 
-## License
-
-MIT License - feel free to use this project for your own purposes.
